@@ -3415,6 +3415,30 @@
     "isDuplicate": false
   },
   {
+    "url": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/AniHosts.cs3",
+    "status": 1,
+    "version": 4,
+    "name": "AniHosts",
+    "internalName": "AniHosts",
+    "authors": [
+      "KSHITIJ8473"
+    ],
+    "description": "Anime with multi audio (hindi,english,sub,kannada,telugu,tamil)",
+    "fileSize": 87645,
+    "repositoryUrl": "https://github.com/KSHITIJ8473/raghav",
+    "language": "en",
+    "tvTypes": [
+      "Anime",
+      "AnimeMovie",
+      "OVA"
+    ],
+    "iconUrl": "https://anihosts.xyz/icon.png",
+    "apiVersion": 1,
+    "fileHash": "sha256-cf7629e022aae7b7a19f8ae1ceae9b4139fff9963e56de865a6b341ce98d94ea",
+    "sourceRepo": "Raghav Repo",
+    "isDuplicate": false
+  },
+  {
     "url": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/AniKotoAnime.cs3",
     "status": 1,
     "version": 22,
@@ -5875,16 +5899,16 @@
     "isDuplicate": true
   },
   {
-    "url": "https://cs.eclipsia.dpdns.org/files/c356d3837cdf4600/Eclipsia.cs3",
+    "url": "https://cs.eclipsia.dpdns.org/files/581c84e682c6d971/Eclipsia.cs3",
     "status": 1,
-    "version": 19,
+    "version": 20,
     "name": "Eclipsia",
     "internalName": "Eclipsia",
     "authors": [
       "Eclipsia"
     ],
     "description": "Curated collection of Providers",
-    "fileSize": 1078443,
+    "fileSize": 1074639,
     "repositoryUrl": "https://gitea.com/eclipsia/cloudstream",
     "language": "en",
     "tvTypes": [
@@ -5893,7 +5917,7 @@
     ],
     "iconUrl": "https://cs3-server.orkestr.run/img/47cdacc9a3f2f869.png",
     "apiVersion": 1,
-    "fileHash": "sha256-c356d3837cdf46005738b77253503c8f91204489000a43351d6ac433d449d775",
+    "fileHash": "sha256-581c84e682c6d971d3537dd24f9d3f5d77bbdf4c65ff44a6c00190f333495cee",
     "sourceRepo": "Eclipsia",
     "isDuplicate": false
   },
@@ -5992,14 +6016,14 @@
   {
     "url": "https://raw.githubusercontent.com/dipender98/Indflix/builds/IndStream.cs3",
     "status": 1,
-    "version": 129,
+    "version": 130,
     "name": "IndStream",
     "internalName": "IndStream",
     "authors": [
       "Indflix"
     ],
     "description": "Federated embed-server resolver keyed by TMDB/IMDB id. Races dozens of independent HLS/DASH servers, picks the fastest CDN per title, and exposes multi-language audio + per-quality links.",
-    "fileSize": 489463,
+    "fileSize": 490093,
     "repositoryUrl": "https://github.com/dipender98/Indflix",
     "language": "hi",
     "tvTypes": [
@@ -6009,7 +6033,7 @@
     ],
     "iconUrl": "https://raw.githubusercontent.com/dipender98/Indflix/main/IndStream/icon.png",
     "apiVersion": 1,
-    "fileHash": "sha256-206a35ec50fae15f20eb2ef46030a5e4ab647681db0cd20236dc00416355864a",
+    "fileHash": "sha256-197ff1bb240e07890b0cfec88f3a8db631844321a5652387b553d5dfedca33fa",
     "sourceRepo": "Indflix",
     "isDuplicate": false
   },
@@ -6035,7 +6059,7 @@
     ],
     "iconUrl": "https://raw.githubusercontent.com/dipender98/Indflix/main/Multimovies/icon.png",
     "apiVersion": 1,
-    "fileHash": "sha256-8d8269750d068e2087a90c6b06de528ff051e8605718d60de1aae414d807f772",
+    "fileHash": "sha256-a64dc9484ebf59289b0c4c0a2c7b531abf76ca714f9efa0c360b809d3b72d143",
     "sourceRepo": "Indflix",
     "isDuplicate": true
   },
@@ -6058,7 +6082,7 @@
     ],
     "iconUrl": "https://raw.githubusercontent.com/dipender98/Indflix/main/Vegamovies/icon.png",
     "apiVersion": 1,
-    "fileHash": "sha256-2343e954aa912abd5c7bc876b923d71d640cea1fea0c696884e25b49b5a1f878",
+    "fileHash": "sha256-8f0c552366b67faf333384d6fd6fc91c20248122d5510def2e3854318e40c15a",
     "sourceRepo": "Indflix",
     "isDuplicate": false
   },
