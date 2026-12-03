@@ -5299,7 +5299,7 @@
     "isDuplicate": false
   },
   {
-    "version": 1,
+    "version": 2,
     "internalName": "Animetsu",
     "name": "Animetsu",
     "pluginClassName": "com.allforu.AnimetsuPlugin",
@@ -5314,11 +5314,11 @@
       "AnimeMovie"
     ],
     "repositoryUrl": "https://github.com/RVRBEAST76/allforu-repo",
-    "url": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/Animetsu-v1.cs3",
+    "url": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/Animetsu-v2.cs3",
     "description": "Animetsu - AniList anime catalogue with the site's Home rails, infinite scroll, sub & dub HLS playback",
     "iconUrl": "https://animetsu.site/android-chrome-512x512.png",
-    "fileHash": "sha256-76dbfee4f2ce9b88b882f48b74e88dcc18ff5589d10a0960cf5df8a22b44f99f",
-    "fileSize": 65489,
+    "fileHash": "sha256-5f49077e5fe180e7f83e261f5674dc926d1db2261195daa675bb4f7b6b75a663",
+    "fileSize": 71866,
     "sourceRepo": "AllForU",
     "isDuplicate": false
   },
@@ -5899,16 +5899,16 @@
     "isDuplicate": true
   },
   {
-    "url": "https://cs.eclipsia.dpdns.org/files/d71fab87728b408e/Eclipsia.cs3",
+    "url": "https://cs.eclipsia.dpdns.org/files/385c59fae49f1cfb/Eclipsia.cs3",
     "status": 1,
-    "version": 21,
+    "version": 22,
     "name": "Eclipsia",
     "internalName": "Eclipsia",
     "authors": [
       "Eclipsia"
     ],
     "description": "Curated collection of Providers",
-    "fileSize": 1075403,
+    "fileSize": 1075964,
     "repositoryUrl": "https://gitea.com/eclipsia/cloudstream",
     "language": "en",
     "tvTypes": [
@@ -5917,7 +5917,7 @@
     ],
     "iconUrl": "https://cs3-server.orkestr.run/img/47cdacc9a3f2f869.png",
     "apiVersion": 1,
-    "fileHash": "sha256-d71fab87728b408ef0dd2c862920172ef75f4d4b2f947ccde1a798401bea716a",
+    "fileHash": "sha256-385c59fae49f1cfbb7020bb62e579309736641d77743433f9e054f9421fd73e6",
     "sourceRepo": "Eclipsia",
     "isDuplicate": false
   },
@@ -6016,14 +6016,14 @@
   {
     "url": "https://raw.githubusercontent.com/dipender98/Indflix/builds/IndStream.cs3",
     "status": 1,
-    "version": 130,
+    "version": 132,
     "name": "IndStream",
     "internalName": "IndStream",
     "authors": [
       "Indflix"
     ],
     "description": "Federated embed-server resolver keyed by TMDB/IMDB id. Races dozens of independent HLS/DASH servers, picks the fastest CDN per title, and exposes multi-language audio + per-quality links.",
-    "fileSize": 492656,
+    "fileSize": 477097,
     "repositoryUrl": "https://github.com/dipender98/Indflix",
     "language": "hi",
     "tvTypes": [
@@ -6033,7 +6033,7 @@
     ],
     "iconUrl": "https://raw.githubusercontent.com/dipender98/Indflix/main/IndStream/icon.png",
     "apiVersion": 1,
-    "fileHash": "sha256-56165ff4a61f763cbfb72ccb39c456b811b6e3eb1687101b5665152c4ba8e4c6",
+    "fileHash": "sha256-876faa6c1cf720cabaae8e6c2cc42a79fc97ac8117a0c5c8ec99dad912a920fd",
     "sourceRepo": "Indflix",
     "isDuplicate": false
   },
@@ -6059,7 +6059,7 @@
     ],
     "iconUrl": "https://raw.githubusercontent.com/dipender98/Indflix/main/Multimovies/icon.png",
     "apiVersion": 1,
-    "fileHash": "sha256-3f0739d82388df091498d44d9d4abb92e9ff5966f32923724e77fd4fec32fd71",
+    "fileHash": "sha256-b5c0036a98a358c41eaabc0db43bc55c7552bc5863ebed66e4df0ec51c0e29d3",
     "sourceRepo": "Indflix",
     "isDuplicate": true
   },
@@ -6082,7 +6082,7 @@
     ],
     "iconUrl": "https://raw.githubusercontent.com/dipender98/Indflix/main/Vegamovies/icon.png",
     "apiVersion": 1,
-    "fileHash": "sha256-49c8da5977f22bf2c7452907177126035414f8d214f845ecb3544c2e4290da7c",
+    "fileHash": "sha256-c8a9deb43a658b81fd1751fe35f80f9801259c4a976ddc6227698db69582395e",
     "sourceRepo": "Indflix",
     "isDuplicate": false
   },
