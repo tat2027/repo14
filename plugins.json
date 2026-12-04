@@ -624,14 +624,14 @@
   {
     "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Cinefreak.cs3",
     "status": 1,
-    "version": 28,
+    "version": 32,
     "name": "Cinefreak",
     "internalName": "Cinefreak",
     "authors": [
       "Phisher98"
     ],
     "description": "Bangla/Hindi Movies/Series",
-    "fileSize": 291581,
+    "fileSize": 311311,
     "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
     "language": "bn",
     "tvTypes": [
@@ -641,7 +641,7 @@
     ],
     "iconUrl": "https://raw.githubusercontent.com/phisher98/Utils/refs/heads/main/Icons/cinefreak.png",
     "apiVersion": 1,
-    "fileHash": "sha256-5459a5fe1de0aba41565a369bbac8b2d6e3d74a23fc69a4e83168802ba7b537e",
+    "fileHash": "sha256-4d9bd5e421331f02b4bd456cc74bd2864aa583dc947bef39c786b63e2f25fd7d",
     "sourceRepo": "Phisher Repo",
     "isDuplicate": false
   },
@@ -2109,14 +2109,14 @@
   {
     "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Ultima.cs3",
     "status": 2,
-    "version": 75,
+    "version": 76,
     "name": "Ultima",
     "internalName": "Ultima",
     "authors": [
       "RowdyRushya,Phisher98"
     ],
     "description": "The ultimate all-in-one home screen: mix sections from all your extensions, smart rows (Trending Everywhere, Fresh, Surprise Me), unified ranked search, section health, cloud sync and watch party",
-    "fileSize": 536600,
+    "fileSize": 553195,
     "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
     "language": "en",
     "tvTypes": [
@@ -2124,7 +2124,7 @@
     ],
     "iconUrl": "https://raw.githubusercontent.com/phisher98/Utils/refs/heads/main/Icons/Ultima.jpg",
     "apiVersion": 1,
-    "fileHash": "sha256-bad372099a247353cc1358acf85e34a6a4a0e828ebb31420175dda43dd91b9dc",
+    "fileHash": "sha256-ba405e0786e1eb85e1327467c745dbae3d49dc449312ffa15a6c3982f59f1558",
     "sourceRepo": "Phisher Repo",
     "isDuplicate": false
   },
