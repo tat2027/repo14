@@ -624,14 +624,14 @@
   {
     "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Cinefreak.cs3",
     "status": 1,
-    "version": 32,
+    "version": 36,
     "name": "Cinefreak",
     "internalName": "Cinefreak",
     "authors": [
       "Phisher98"
     ],
     "description": "Bangla/Hindi Movies/Series",
-    "fileSize": 311311,
+    "fileSize": 315716,
     "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
     "language": "bn",
     "tvTypes": [
@@ -641,7 +641,7 @@
     ],
     "iconUrl": "https://raw.githubusercontent.com/phisher98/Utils/refs/heads/main/Icons/cinefreak.png",
     "apiVersion": 1,
-    "fileHash": "sha256-4d9bd5e421331f02b4bd456cc74bd2864aa583dc947bef39c786b63e2f25fd7d",
+    "fileHash": "sha256-4da7225d3dff5980440ef43da9367beb6eeceece30288990bca377ab7393b8d3",
     "sourceRepo": "Phisher Repo",
     "isDuplicate": false
   },
@@ -1937,6 +1937,28 @@
     "iconUrl": "https://i.postimg.cc/FRwFFtyT/logo.png",
     "apiVersion": 1,
     "fileHash": "sha256-b34bce0f8745ae5a7e399e569638ab55cca068dddc528f78aa3283fe31a158e5",
+    "sourceRepo": "Phisher Repo",
+    "isDuplicate": false
+  },
+  {
+    "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/TamilMV.cs3",
+    "status": 1,
+    "version": 2,
+    "name": "TamilMV",
+    "internalName": "TamilMV",
+    "authors": [
+      "Phisher98"
+    ],
+    "description": "Tamil, Telugu, Hindi, Malayalam, Kannada & English movies (direct stream / magnet / torrent)",
+    "fileSize": 195800,
+    "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
+    "language": "ta",
+    "tvTypes": [
+      "Movie"
+    ],
+    "iconUrl": "https://www.1tamilmv.fr/uploads/monthly_2026_04/logo.png.a2fe3a46dd23c8b4b3798642925294b9.png",
+    "apiVersion": 1,
+    "fileHash": "sha256-f15321bb962bdcbd5b4ed78f92a0718a78765b63d50b15558cf59977699f1072",
     "sourceRepo": "Phisher Repo",
     "isDuplicate": false
   },
@@ -5532,16 +5554,16 @@
     "isDuplicate": false
   },
   {
-    "url": "https://raw.githubusercontent.com/MrXtron/CloudStream-Extension/builds/JioTVPlus.cs3",
+    "url": "https://raw.githubusercontent.com/MrXtron/CloudStream-Extension/builds/JioTV+.cs3",
     "status": 1,
     "version": 4,
-    "name": "JioTVPlus",
-    "internalName": "JioTVPlus",
+    "name": "JioTV+",
+    "internalName": "JioTV+",
     "authors": [
       "Xtron"
     ],
     "description": "JioTV+ Live TV",
-    "fileSize": 155697,
+    "fileSize": 155698,
     "repositoryUrl": "https://github.com/MrXtron/CloudStream-Extension",
     "language": "hi",
     "tvTypes": [
@@ -5549,7 +5571,7 @@
     ],
     "iconUrl": "https://raw.githubusercontent.com/MrXtron/CloudStream-Extension/refs/heads/main/Files/Icons/JioTVPlus.png",
     "apiVersion": 1,
-    "fileHash": "sha256-4e26bb5a7c2d254575c113258e173c033b40e1e5f6ce8da030300a730d3f5f26",
+    "fileHash": "sha256-8c717227017b99c0ac670a9e2ac0616f8fd9e193f8c320087ce1e954f074ca62",
     "sourceRepo": "Xtron Repo",
     "isDuplicate": false
   },
@@ -5579,14 +5601,14 @@
   {
     "url": "https://raw.githubusercontent.com/MrXtron/CloudStream-Extension/builds/MovieBox.cs3",
     "status": 1,
-    "version": 60,
+    "version": 61,
     "name": "MovieBox [Xtron Repo]",
     "internalName": "MovieBox_xtron_repo",
     "authors": [
       "Xtron"
     ],
     "description": "Multi Language Movies and Series Provider",
-    "fileSize": 299533,
+    "fileSize": 300553,
     "repositoryUrl": "https://github.com/MrXtron/CloudStream-Extension",
     "language": "hi",
     "tvTypes": [
@@ -5595,7 +5617,7 @@
     ],
     "iconUrl": "https://raw.githubusercontent.com/MrXtron/CloudStream-Extension/refs/heads/main/Files/Icons/MovieBox.png",
     "apiVersion": 1,
-    "fileHash": "sha256-294c56ed3381b6807de58ce83a99a9eb37efe8772e18be8dd0bc8fb140190f41",
+    "fileHash": "sha256-18e33afad880c8dc8d44872543f90f06daa07dbf514ed22704fa2a89598d4876",
     "sourceRepo": "Xtron Repo",
     "isDuplicate": true
   },
@@ -5765,14 +5787,14 @@
   {
     "url": "https://raw.githubusercontent.com/MrXtron/CloudStream-Extension/builds/XtronPlay.cs3",
     "status": 1,
-    "version": 27,
+    "version": 28,
     "name": "XtronPlay",
     "internalName": "XtronPlay",
     "authors": [
       "Xtron"
     ],
     "description": "All-in-One Premium Stream Engine for Netflix, Prime Video, Hotstar, and Disney Studio Universes.",
-    "fileSize": 207158,
+    "fileSize": 208070,
     "repositoryUrl": "https://github.com/MrXtron/CloudStream-Extension",
     "language": "hi",
     "tvTypes": [
@@ -5781,21 +5803,21 @@
     ],
     "iconUrl": "https://raw.githubusercontent.com/MrXtron/CloudStream-Extension/refs/heads/main/Files/Icons/XtronPlay.png",
     "apiVersion": 1,
-    "fileHash": "sha256-cd036d351d5531be54e1e602f35a8e6844d6dfd78543f1ea31985d26f6d15e10",
+    "fileHash": "sha256-81087bff7e843cc4b895131bd36abdb74c4e4f8e8e20b4947061ce527915ef12",
     "sourceRepo": "Xtron Repo",
     "isDuplicate": false
   },
   {
     "url": "https://raw.githubusercontent.com/MrXtron/CloudStream-Extension/builds/XtronPlayMobile.cs3",
     "status": 1,
-    "version": 21,
+    "version": 23,
     "name": "XtronPlayMobile",
     "internalName": "XtronPlayMobile",
     "authors": [
       "Xtron"
     ],
     "description": "Premium Stream Engine (Mobile Version) for Netflix, Prime Video, Hotstar, and Disney Studio Universes.",
-    "fileSize": 193883,
+    "fileSize": 193915,
     "repositoryUrl": "https://github.com/MrXtron/CloudStream-Extension",
     "language": "hi",
     "tvTypes": [
@@ -5804,7 +5826,7 @@
     ],
     "iconUrl": "https://raw.githubusercontent.com/MrXtron/CloudStream-Extension/refs/heads/main/Files/Icons/XtronPlayM.png",
     "apiVersion": 1,
-    "fileHash": "sha256-3591e8f1b58ad78b9cf8536058de665abbcc833ef3c67cc77ee9d8ca2303921b",
+    "fileHash": "sha256-f23a04c9229866eda38340758ecdd22bd3058c39260281decc707df8947f2f14",
     "sourceRepo": "Xtron Repo",
     "isDuplicate": false
   },
@@ -5899,39 +5921,39 @@
     "isDuplicate": true
   },
   {
-    "url": "https://cs.eclipsia.dpdns.org/files/385c59fae49f1cfb/Eclipsia.cs3",
+    "url": "https://cs.eclipsia.dpdns.org/files/5be8362f60ee2ee2/Eclipsia.cs3",
     "status": 1,
-    "version": 22,
+    "version": 23,
     "name": "Eclipsia",
     "internalName": "Eclipsia",
     "authors": [
       "Eclipsia"
     ],
     "description": "Curated collection of Providers",
-    "fileSize": 1075964,
+    "fileSize": 1083452,
     "repositoryUrl": "https://gitea.com/eclipsia/cloudstream",
     "language": "en",
     "tvTypes": [
       "Movie",
       "TvSeries"
     ],
-    "iconUrl": "https://cs3-server.orkestr.run/img/47cdacc9a3f2f869.png",
+    "iconUrl": "https://cs.eclipsia.dpdns.org/img/47cdacc9a3f2f869.png",
     "apiVersion": 1,
-    "fileHash": "sha256-385c59fae49f1cfbb7020bb62e579309736641d77743433f9e054f9421fd73e6",
+    "fileHash": "sha256-5be8362f60ee2ee299428d5aee75dd49ff8885a00ad529df59a08eba7f9d5356",
     "sourceRepo": "Eclipsia",
     "isDuplicate": false
   },
   {
-    "url": "https://cs.eclipsia.dpdns.org/files/7ffce22c5c17c926/EclipsiaAnime.cs3",
+    "url": "https://cs.eclipsia.dpdns.org/files/e05811469d5f8d0c/EclipsiaAnime.cs3",
     "status": 1,
-    "version": 13,
+    "version": 14,
     "name": "EclipsiaAnime",
     "internalName": "EclipsiaAnime",
     "authors": [
       "Eclipsia"
     ],
     "description": "AniList & Kitsu Catalog with Anime Providers",
-    "fileSize": 997256,
+    "fileSize": 1002974,
     "repositoryUrl": "https://gitea.com/eclipsia/cloudstream",
     "language": "en",
     "tvTypes": [
@@ -5939,39 +5961,39 @@
       "AnimeMovie",
       "OVA"
     ],
-    "iconUrl": "https://cs3-server.orkestr.run/img/47cdacc9a3f2f869.png",
+    "iconUrl": "https://cs.eclipsia.dpdns.org/img/47cdacc9a3f2f869.png",
     "apiVersion": 1,
-    "fileHash": "sha256-7ffce22c5c17c926161538831cc82d5192f8fc3891639e480f6442e96c112587",
+    "fileHash": "sha256-e05811469d5f8d0c0f46f17dccfa294135165ea9b7708103499bff4e1bc433b3",
     "sourceRepo": "Eclipsia",
     "isDuplicate": false
   },
   {
-    "url": "https://cs.eclipsia.dpdns.org/files/1758b60e2025909a/EclipsiaBDIX.cs3",
+    "url": "https://cs.eclipsia.dpdns.org/files/dcfea2263d27da7b/EclipsiaBDIX.cs3",
     "status": 1,
-    "version": 10,
+    "version": 11,
     "name": "EclipsiaBDIX",
     "internalName": "EclipsiaBDIX",
     "authors": [
       "Eclipsia"
     ],
     "description": "Bangladesh Only",
-    "fileSize": 849222,
+    "fileSize": 849987,
     "repositoryUrl": "https://gitea.com/eclipsia/cloudstream",
     "language": "en",
     "tvTypes": [
       "Movie",
       "TvSeries"
     ],
-    "iconUrl": "https://cs3-server.orkestr.run/img/113e041859b58540.png",
+    "iconUrl": "https://cs.eclipsia.dpdns.org/img/113e041859b58540.png",
     "apiVersion": 1,
-    "fileHash": "sha256-1758b60e2025909abacb22b9edc9eab140f706ab82cd0c48ecae0bf25244674e",
+    "fileHash": "sha256-dcfea2263d27da7b10f7fd6f6272206c3c527d1dc1dce8bf409f614f9fa7685c",
     "sourceRepo": "Eclipsia",
     "isDuplicate": false
   },
   {
     "url": "https://cs.eclipsia.dpdns.org/files/ac788dcd6aeb50fd/LiveSports.cs3",
     "status": 1,
-    "version": 10,
+    "version": 11,
     "name": "LiveSports",
     "internalName": "LiveSports",
     "authors": [
@@ -5984,7 +6006,7 @@
     "tvTypes": [
       "Live"
     ],
-    "iconUrl": "https://cs3-server.orkestr.run/img/1af19da1f4cde7ed.png",
+    "iconUrl": "https://cs.eclipsia.dpdns.org/img/1af19da1f4cde7ed.png",
     "apiVersion": 1,
     "fileHash": "sha256-ac788dcd6aeb50fd3e15fcaf8ede1e775ecfdf4f8e8010b722c49a8d29d59f81",
     "sourceRepo": "Eclipsia",
@@ -5993,7 +6015,7 @@
   {
     "url": "https://cs.eclipsia.dpdns.org/files/04b7bc0a586924a8/NetMirror.cs3",
     "status": 1,
-    "version": 10,
+    "version": 11,
     "name": "NetMirror",
     "internalName": "NetMirror",
     "authors": [
@@ -6007,7 +6029,7 @@
       "Movie",
       "TvSeries"
     ],
-    "iconUrl": "https://cs3-server.orkestr.run/img/66620f82ee5045fb.png",
+    "iconUrl": "https://cs.eclipsia.dpdns.org/img/66620f82ee5045fb.png",
     "apiVersion": 1,
     "fileHash": "sha256-04b7bc0a586924a84e410d588330f7113d0a3352ceddf6c26f492e45271c384e",
     "sourceRepo": "Eclipsia",
