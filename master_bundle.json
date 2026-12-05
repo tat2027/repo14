@@ -6038,14 +6038,14 @@
   {
     "url": "https://raw.githubusercontent.com/dipender98/Indflix/builds/IndStream.cs3",
     "status": 1,
-    "version": 132,
+    "version": 133,
     "name": "IndStream",
     "internalName": "IndStream",
     "authors": [
       "Indflix"
     ],
     "description": "Federated embed-server resolver keyed by TMDB/IMDB id. Races dozens of independent HLS/DASH servers, picks the fastest CDN per title, and exposes multi-language audio + per-quality links.",
-    "fileSize": 477097,
+    "fileSize": 501535,
     "repositoryUrl": "https://github.com/dipender98/Indflix",
     "language": "hi",
     "tvTypes": [
@@ -6055,7 +6055,7 @@
     ],
     "iconUrl": "https://raw.githubusercontent.com/dipender98/Indflix/main/IndStream/icon.png",
     "apiVersion": 1,
-    "fileHash": "sha256-876faa6c1cf720cabaae8e6c2cc42a79fc97ac8117a0c5c8ec99dad912a920fd",
+    "fileHash": "sha256-b1100b0b1a0aa0301f5f4bffbaa52bfa7500c7b12cec2ad68d3df97888652ed4",
     "sourceRepo": "Indflix",
     "isDuplicate": false
   },
@@ -6069,7 +6069,7 @@
       "Indflix"
     ],
     "description": "Fast and Multi-Language Provider",
-    "fileSize": 136566,
+    "fileSize": 138155,
     "repositoryUrl": "https://github.com/dipender98/Indflix",
     "language": "hi",
     "tvTypes": [
@@ -6081,7 +6081,7 @@
     ],
     "iconUrl": "https://raw.githubusercontent.com/dipender98/Indflix/main/Multimovies/icon.png",
     "apiVersion": 1,
-    "fileHash": "sha256-b5c0036a98a358c41eaabc0db43bc55c7552bc5863ebed66e4df0ec51c0e29d3",
+    "fileHash": "sha256-ceb8ab12b422eb40047fa97a95abdfbbfa8f228eb583e4e9a9f7934a0ade2819",
     "sourceRepo": "Indflix",
     "isDuplicate": true
   },
@@ -6104,7 +6104,7 @@
     ],
     "iconUrl": "https://raw.githubusercontent.com/dipender98/Indflix/main/Vegamovies/icon.png",
     "apiVersion": 1,
-    "fileHash": "sha256-c8a9deb43a658b81fd1751fe35f80f9801259c4a976ddc6227698db69582395e",
+    "fileHash": "sha256-90645d25343383d32877992b8691259b446e9633ad86e4e290819b1de177ea6c",
     "sourceRepo": "Indflix",
     "isDuplicate": false
   },
