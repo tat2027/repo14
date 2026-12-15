@@ -458,14 +458,14 @@
   {
     "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/AniPm.cs3",
     "status": 1,
-    "version": 3,
+    "version": 6,
     "name": "AniPm",
     "internalName": "AniPm",
     "authors": [
       "Phisher98"
     ],
     "description": "AniPm - Watch Anime Online Free",
-    "fileSize": 255754,
+    "fileSize": 255776,
     "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
     "language": "en",
     "tvTypes": [
@@ -475,7 +475,7 @@
     ],
     "iconUrl": "https://a.favicon.im/ani.pm?larger=true",
     "apiVersion": 1,
-    "fileHash": "sha256-bb3c354e12f5a4e93d193d8b0119593124756db0608c5df7ecd0b15264c23371",
+    "fileHash": "sha256-3c0d516267e7c52be14f3659f214c25d78fd99a0fe436c2a9dc1e4af64daa44b",
     "sourceRepo": "Phisher Repo",
     "isDuplicate": false
   },
@@ -1838,7 +1838,7 @@
   {
     "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/StreamPlay.cs3",
     "status": 1,
-    "version": 748,
+    "version": 752,
     "name": "StreamPlay",
     "internalName": "StreamPlay",
     "authors": [
@@ -1846,7 +1846,7 @@
       "Hexated"
     ],
     "description": "#1 best extension based on MultiAPI",
-    "fileSize": 2371271,
+    "fileSize": 2371359,
     "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
     "language": "en",
     "tvTypes": [
@@ -1859,7 +1859,7 @@
     ],
     "iconUrl": "https://i3.wp.com/yt3.googleusercontent.com/ytc/AIdro_nCBArSmvOc6o-k2hTYpLtQMPrKqGtAw_nC20rxm70akA=s900-c-k-c0x00ffffff-no-rj?ssl=1",
     "apiVersion": 1,
-    "fileHash": "sha256-46556faa04c5cd37cc313caf13bb88d6a806af95e0ca60678b173e13018cc748",
+    "fileHash": "sha256-2dfb74535d280b5ec43d84c16202cdb38c52f1ab8cc1e1cca2538077a1396ede",
     "sourceRepo": "Phisher Repo",
     "isDuplicate": false
   },
@@ -5171,6 +5171,58 @@
     "isDuplicate": false
   },
   {
+    "version": 4,
+    "internalName": "Cinebetix",
+    "name": "Cinebetix",
+    "pluginClassName": "com.allforu.CinebetixPlugin",
+    "status": 1,
+    "apiVersion": 1,
+    "language": "es",
+    "authors": [
+      "AllForU"
+    ],
+    "tvTypes": [
+      "Movie",
+      "TvSeries",
+      "Anime",
+      "AnimeMovie",
+      "Live"
+    ],
+    "repositoryUrl": "https://github.com/RVRBEAST76/allforu-repo",
+    "url": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/Cinebetix-v4.cs3",
+    "description": "Cinebetix - Peliculas, series, anime y TV en vivo (Latino) con filas por seccion, busqueda e infinite scroll",
+    "iconUrl": "https://www.cinebetix.com/icon-512.png",
+    "fileHash": "sha256-439910b090018fd6a88c5b763d66d7cd2178c560913bf97e5561f6aecd1ee715",
+    "fileSize": 58838,
+    "sourceRepo": "AllForU",
+    "isDuplicate": false
+  },
+  {
+    "version": 2,
+    "internalName": "AllTV4U",
+    "name": "AllTV4U",
+    "pluginClassName": "com.allforu.AllTv4uPlugin",
+    "status": 1,
+    "apiVersion": 1,
+    "language": "en",
+    "authors": [
+      "AllForU"
+    ],
+    "tvTypes": [
+      "Live",
+      "Movie",
+      "TvSeries"
+    ],
+    "repositoryUrl": "https://github.com/RVRBEAST76/allforu-repo",
+    "url": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/AllTV4U-v2.cs3",
+    "description": "AllTV4U - Premium Xtream Live TV, Movies & Series with country/language setup, flags, counts, likes & ratings, and separate Home rails",
+    "iconUrl": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/main/alltv4u.png",
+    "fileHash": "sha256-ad5a996b4486e326cc826703658a94bab76e1005d824e9a5610efeef022f200c",
+    "fileSize": 92586,
+    "sourceRepo": "AllForU",
+    "isDuplicate": false
+  },
+  {
     "version": 1,
     "internalName": "BBLive",
     "name": "BB Live",
@@ -6199,7 +6251,7 @@
   {
     "iconUrl": "https://raw.githubusercontent.com/Shakzz890/cloudstream-extensions-shakzz/main/icons/ShakzzVerse.png",
     "repositoryUrl": "https://github.com/Shakzz890/cloudstream-extensions-shakzz",
-    "fileSize": 66295,
+    "fileSize": 70033,
     "status": 1,
     "language": "en",
     "authors": [
@@ -6209,7 +6261,7 @@
       "Movie",
       "TvSeries"
     ],
-    "version": 63,
+    "version": 65,
     "internalName": "ShakzzVerse",
     "description": "Netflix, PrimeVideo, Disney+ Hotstar Contents in Multiple Languages",
     "url": "https://raw.githubusercontent.com/Shakzz890/cloudstream-extensions-shakzz/builds/ShakzzVerse.cs3",
@@ -6264,7 +6316,7 @@
   {
     "iconUrl": "https://raw.githubusercontent.com/Shakzz890/cloudstream-extensions-shakzz/main/icons/netflix.jpg",
     "repositoryUrl": "https://github.com/Shakzz890/cloudstream-extensions-shakzz",
-    "fileSize": 9047,
+    "fileSize": 95393,
     "status": 1,
     "language": "en",
     "authors": [
@@ -6274,7 +6326,7 @@
       "Movie",
       "TvSeries"
     ],
-    "version": 1,
+    "version": 2,
     "internalName": "NetMirror_shakzz_repo",
     "description": "Orginally called NetNaija Watch stream now",
     "url": "https://raw.githubusercontent.com/Shakzz890/cloudstream-extensions-shakzz/builds/Netmirror.cs3",
@@ -6285,7 +6337,7 @@
   {
     "iconUrl": "https://raw.githubusercontent.com/Shakzz890/cloudstream-extensions-shakzz/main/icons/Viu.png",
     "repositoryUrl": "https://github.com/Shakzz890/cloudstream-extensions-shakzz",
-    "fileSize": 50657,
+    "fileSize": 51611,
     "status": 1,
     "language": "en",
     "authors": [
@@ -6295,7 +6347,7 @@
       "Movie",
       "TvSeries"
     ],
-    "version": 1,
+    "version": 2,
     "internalName": "Viu",
     "description": "Viu Philippines: Asian dramas, movies and shows with English subtitles.",
     "url": "https://raw.githubusercontent.com/Shakzz890/cloudstream-extensions-shakzz/builds/Viu.cs3",
@@ -6306,14 +6358,14 @@
   {
     "url": "https://raw.githubusercontent.com/Shakzz890/cloudstream-extensions-shakzz/builds/AniSuge.cs3",
     "status": 1,
-    "version": 1,
+    "version": 2,
     "name": "AniSuge [Shakzz Repo]",
     "internalName": "AniSuge_shakzz_repo",
     "authors": [
       "Shakzz"
     ],
     "description": "Anime from AniSuge with Sub and Dub support",
-    "fileSize": 70299,
+    "fileSize": 70321,
     "repositoryUrl": "https://github.com/Shakzz890/cloudstream-extensions-shakzz",
     "language": "en",
     "tvTypes": [
@@ -6379,7 +6431,7 @@
     "jarFileSize": 55663,
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/Shakzz890/cloudstream-extensions-shakzz",
-    "fileSize": 31338,
+    "fileSize": 31334,
     "status": 1,
     "language": "en",
     "authors": [
@@ -6390,7 +6442,7 @@
       "Anime",
       "Cartoon"
     ],
-    "version": 7,
+    "version": 8,
     "internalName": "Animexin_shakzz_repo",
     "description": "Anime and Movies",
     "url": "https://raw.githubusercontent.com/Shakzz890/cloudstream-extensions-shakzz/builds/Animexin.cs3",
