@@ -362,14 +362,14 @@
   {
     "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Animenosub.cs3",
     "status": 1,
-    "version": 15,
+    "version": 16,
     "name": "Animenosub",
     "internalName": "Animenosub",
     "authors": [
       "Phisher98"
     ],
     "description": "Anime and Movies",
-    "fileSize": 212092,
+    "fileSize": 221638,
     "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
     "language": "en",
     "tvTypes": [
@@ -379,7 +379,7 @@
     ],
     "iconUrl": "https://www.google.com/s2/favicons?domain=animenosub.to&sz=%size%",
     "apiVersion": 1,
-    "fileHash": "sha256-023b6d19624732280900b65c50e823cdbb2da006d182aeeec2e1f4f3f63a3708",
+    "fileHash": "sha256-d37d241b9ab0589ab3fe3924499abee0c37dfa507f0c1ae12a2ab24ce1f86e41",
     "sourceRepo": "Phisher Repo",
     "isDuplicate": false
   },
@@ -1388,6 +1388,29 @@
     "iconUrl": "https://raw.githubusercontent.com/phisher98/Utils/refs/heads/main/Icons/MicroTV.png",
     "apiVersion": 1,
     "fileHash": "sha256-d23c8365b83e0d9cad8655566a65a78ae78d7a10a410ce9fc1de73fe29cba34d",
+    "sourceRepo": "Phisher Repo",
+    "isDuplicate": false
+  },
+  {
+    "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/MovieBlast.cs3",
+    "status": 1,
+    "version": 1,
+    "name": "MovieBlast",
+    "internalName": "MovieBlast",
+    "authors": [
+      "Phisher98"
+    ],
+    "description": "MovieBlast App",
+    "fileSize": 196245,
+    "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
+    "language": "te",
+    "tvTypes": [
+      "Movie",
+      "TvSeries"
+    ],
+    "iconUrl": "https://raw.githubusercontent.com/phisher98/Utils/refs/heads/main/Icons/movieblast.png",
+    "apiVersion": 1,
+    "fileHash": "sha256-8998a1534ff986421493691e243c7123607634c4281014109ed8e885540be936",
     "sourceRepo": "Phisher Repo",
     "isDuplicate": false
   },
@@ -5137,7 +5160,7 @@
     "isDuplicate": false
   },
   {
-    "version": 12,
+    "version": 15,
     "internalName": "LaMovie",
     "name": "LaMovie",
     "pluginClassName": "com.allforu.LaMoviePlugin",
@@ -5154,11 +5177,11 @@
       "AnimeMovie"
     ],
     "repositoryUrl": "https://github.com/RVRBEAST76/allforu-repo",
-    "url": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/LaMovie-v12.cs3",
+    "url": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/LaMovie-v15.cs3",
     "description": "LaMovie - Peliculas, series y anime en HD (Spanish)",
     "iconUrl": "https://lamovie.org/wp-content/uploads/2025/05/cropped-La.movie_-192x192.png",
-    "fileHash": "sha256-5f0e918f8fb35b5d167258aac0a003b5935c6140808ef123a8e508e62b0a141b",
-    "fileSize": 59548,
+    "fileHash": "sha256-97a693c696de938e1c4ba92aeaecee2a6842e2e0ba902d46043f849a4da8e0bf",
+    "fileSize": 72046,
     "sourceRepo": "AllForU",
     "isDuplicate": false
   },
@@ -6049,7 +6072,7 @@
       "parmod19"
     ],
     "description": "Ultimate hub for Indian Hindi Daily Soaps & Dramas",
-    "fileSize": 224316,
+    "fileSize": 224312,
     "repositoryUrl": "https://github.com/MrXtron/CloudStream-Extension",
     "language": "hi",
     "tvTypes": [
@@ -6057,7 +6080,7 @@
     ],
     "iconUrl": "https://raw.githubusercontent.com/MrXtron/CloudStream-Extension/refs/heads/main/Files/Icons/XtronTV.png",
     "apiVersion": 1,
-    "fileHash": "sha256-9533eef6c2255f348ae4c0f82791aca2984b68ba9741d28de48850ad54cfa7ea",
+    "fileHash": "sha256-ea775da6635515efa2be969541635cf00c42babaefbc2bbbae8ea0323ea4bb8b",
     "sourceRepo": "Xtron Repo",
     "isDuplicate": false
   },
