@@ -1392,16 +1392,39 @@
     "isDuplicate": false
   },
   {
-    "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/MovieBlast.cs3",
+    "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Motchill.cs3",
     "status": 1,
     "version": 1,
+    "name": "Motchill",
+    "internalName": "Motchill",
+    "authors": [
+      "Phisher98"
+    ],
+    "description": "Motchill - Vietnamese movies & TV series (Vietsub, Thuyết Minh)",
+    "fileSize": 232068,
+    "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
+    "language": "vi",
+    "tvTypes": [
+      "Movie",
+      "TvSeries"
+    ],
+    "iconUrl": "https://www.google.com/s2/favicons?domain=motchilly.shop&sz=%size%",
+    "apiVersion": 1,
+    "fileHash": "sha256-f80cb5fd3d99eb8c01c1b20f8d5ce64ec91da8e2405004990b2d5f3a9461b7f1",
+    "sourceRepo": "Phisher Repo",
+    "isDuplicate": false
+  },
+  {
+    "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/MovieBlast.cs3",
+    "status": 1,
+    "version": 2,
     "name": "MovieBlast",
     "internalName": "MovieBlast",
     "authors": [
       "Phisher98"
     ],
     "description": "MovieBlast App",
-    "fileSize": 196245,
+    "fileSize": 197307,
     "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
     "language": "te",
     "tvTypes": [
@@ -1410,7 +1433,7 @@
     ],
     "iconUrl": "https://raw.githubusercontent.com/phisher98/Utils/refs/heads/main/Icons/movieblast.png",
     "apiVersion": 1,
-    "fileHash": "sha256-8998a1534ff986421493691e243c7123607634c4281014109ed8e885540be936",
+    "fileHash": "sha256-22a69b89ff3a87773594e1debd3554e78933a3383ff48b2757364dbab24a9ad3",
     "sourceRepo": "Phisher Repo",
     "isDuplicate": false
   },
@@ -1856,6 +1879,29 @@
     "iconUrl": "https://raw.githubusercontent.com/phisher98/Utils/refs/heads/main/Icons/Ringz.png",
     "apiVersion": 1,
     "fileHash": "sha256-9e4e31be10ae35bc65245382653460f89cc2766a9fa6d2b13e867eb4d33772be",
+    "sourceRepo": "Phisher Repo",
+    "isDuplicate": false
+  },
+  {
+    "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/RoPhim.cs3",
+    "status": 1,
+    "version": 1,
+    "name": "RoPhim",
+    "internalName": "RoPhim",
+    "authors": [
+      "Phisher98"
+    ],
+    "description": "RoPhim - Vietnamese movies & TV series (Vietsub, Thuyết Minh)",
+    "fileSize": 218699,
+    "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
+    "language": "vi",
+    "tvTypes": [
+      "Movie",
+      "TvSeries"
+    ],
+    "iconUrl": "https://www.google.com/s2/favicons?domain=rophim.net&sz=%size%",
+    "apiVersion": 1,
+    "fileHash": "sha256-1700c2a8ca032e6d1a81beea5207719b60c1783ece13e49a09a8e42794dcb6a0",
     "sourceRepo": "Phisher Repo",
     "isDuplicate": false
   },
@@ -3136,10 +3182,10 @@
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/refs/heads/master/Logos/PlayZTVProvider/logo.jpg",
-    "fileHash": "sha256-d86ed58c984a19128a5d4e138b039b870ac4e1b760b3aa1b8499f1a0fe1eb10b",
+    "fileHash": "sha256-f4c9a2804c3520d364d5d8a3926f9aa8f86329bf8cce3dc664f58521e2a1a819",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/NivinCNC/CNCVerse-Cloud-Stream-Extension",
-    "fileSize": 118938,
+    "fileSize": 120932,
     "status": 1,
     "language": "ta",
     "authors": [
@@ -3148,7 +3194,7 @@
     "tvTypes": [
       "Live"
     ],
-    "version": 50,
+    "version": 51,
     "internalName": "PlayZTVProvider",
     "description": "Watch Live TV channels & sports via PlayZTV",
     "url": "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/builds/PlayZTVProvider.cs3",
@@ -3273,10 +3319,10 @@
   },
   {
     "iconUrl": "https://sportzxlive.com/wp-content/uploads/2026/04/cropped-logo-1-2048x1611-1-1024x806.png",
-    "fileHash": "sha256-814950e65834e929d8d3eb66fa4c50223bbd9c3c786188a3ba934d4e185d6ab4",
+    "fileHash": "sha256-933102587bd82b9a4cedc2f8ec4dda39db2cee39c762eb2cdc74786463918a0b",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/NivinCNC/CNCVerse-Cloud-Stream-Extension",
-    "fileSize": 123794,
+    "fileSize": 124548,
     "status": 1,
     "language": "ta",
     "authors": [
@@ -3285,7 +3331,7 @@
     "tvTypes": [
       "Live"
     ],
-    "version": 33,
+    "version": 34,
     "internalName": "SportzxProvider",
     "description": "Watch Live Sports Events via SportzX",
     "url": "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/builds/SportzxProvider.cs3",
@@ -6185,7 +6231,7 @@
       "Eclipsia"
     ],
     "description": "Curated collection of Providers",
-    "fileSize": 1158881,
+    "fileSize": 1159369,
     "repositoryUrl": "https://codefloe.com/eclipsia/cloudstream",
     "language": "en",
     "tvTypes": [
@@ -6194,7 +6240,7 @@
     ],
     "iconUrl": "https://cs.eclipsia.dpdns.org/icons/eclipsia.png",
     "apiVersion": 1,
-    "fileHash": "sha256-3b179a7e420fc5a566b84af57c1a66ce83b9b2aea16105cb42f15db7a7f54a69",
+    "fileHash": "sha256-3ff79c27183e36a76e8cedd8583af8dfb39bdf891998198abc55140fa3e38f30",
     "sourceRepo": "Eclipsia",
     "isDuplicate": false
   },
@@ -6208,7 +6254,7 @@
       "Eclipsia"
     ],
     "description": "AniList & Kitsu Catalog with Anime Providers",
-    "fileSize": 1062978,
+    "fileSize": 1063417,
     "repositoryUrl": "https://codefloe.com/eclipsia/cloudstream",
     "language": "en",
     "tvTypes": [
@@ -6220,21 +6266,21 @@
     ],
     "iconUrl": "https://cs.eclipsia.dpdns.org/icons/eclipsia.png",
     "apiVersion": 1,
-    "fileHash": "sha256-f773a3005f6b14958da6183ca0d12cb3299fb9a265db4c8a5dffdb492173a6d3",
+    "fileHash": "sha256-172223ebc283e2cdea304267e2849d57d29f7f99c7732ca0d71bb9ff968992c7",
     "sourceRepo": "Eclipsia",
     "isDuplicate": false
   },
   {
     "url": "https://cs.eclipsia.dpdns.org/eclipsiabdix.cs3",
     "status": 1,
-    "version": 10,
+    "version": 13,
     "name": "EclipsiaBDIX",
     "internalName": "EclipsiaBDIX",
     "authors": [
       "Eclipsia"
     ],
     "description": "Bangladesh Only",
-    "fileSize": 902758,
+    "fileSize": 921133,
     "repositoryUrl": "https://codefloe.com/eclipsia/cloudstream",
     "language": "en",
     "tvTypes": [
@@ -6243,7 +6289,7 @@
     ],
     "iconUrl": "https://cs.eclipsia.dpdns.org/icons/eclipsia-bdix.png",
     "apiVersion": 1,
-    "fileHash": "sha256-0bd33a9d583a9eeb4a0e80bcbf81c141bc873a17ab3d34a8e2f8655027458ca6",
+    "fileHash": "sha256-3b5cb7254301cd15c9646a19d092aad78e3867e20e7cf1af2ea3c7ac77691ea8",
     "sourceRepo": "Eclipsia",
     "isDuplicate": false
   },
@@ -6257,7 +6303,7 @@
       "Eclipsia"
     ],
     "description": "Live Sports Events",
-    "fileSize": 2983887,
+    "fileSize": 2984292,
     "repositoryUrl": "https://codefloe.com/eclipsia/cloudstream",
     "language": "en",
     "tvTypes": [
@@ -6265,7 +6311,7 @@
     ],
     "iconUrl": "https://cs.eclipsia.dpdns.org/icons/livesports.png",
     "apiVersion": 1,
-    "fileHash": "sha256-301831721755fc54c84cf7608518d5e633843880dad6d85285ff213587e17fe0",
+    "fileHash": "sha256-cf38245b0d83f9cfdb914fad94a3d4212042622a13bbac254b71a287f2cf7bc1",
     "sourceRepo": "Eclipsia",
     "isDuplicate": false
   },
@@ -6279,7 +6325,7 @@
       "Eclipsia"
     ],
     "description": "Netflix, Prime Video, Disney+ & more",
-    "fileSize": 790862,
+    "fileSize": 791258,
     "repositoryUrl": "https://codefloe.com/eclipsia/cloudstream",
     "language": "en",
     "tvTypes": [
@@ -6288,7 +6334,7 @@
     ],
     "iconUrl": "https://cs.eclipsia.dpdns.org/icons/soryn.png",
     "apiVersion": 1,
-    "fileHash": "sha256-2399e13aed34eeb172609ed5c911994c6d6759b563d398746566015f6080d7b4",
+    "fileHash": "sha256-5ea704f2d56de75e4a00ef21efb2f6d89f64360a7821d46a83e6f4af99bb401c",
     "sourceRepo": "Eclipsia",
     "isDuplicate": false
   },
