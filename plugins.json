@@ -2452,6 +2452,28 @@
     "isDuplicate": false
   },
   {
+    "iconUrl": "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/refs/heads/master/Logos/AK47SportsProvider/logo.png",
+    "fileHash": "sha256-0289e1489ed34f9f7b0d76956ab65eec36bcc95b4d5af6d57ff7cbfa3edadae5",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/NivinCNC/CNCVerse-Cloud-Stream-Extension",
+    "fileSize": 119744,
+    "status": 1,
+    "language": "ta",
+    "authors": [
+      "NivinCNC"
+    ],
+    "tvTypes": [
+      "Live"
+    ],
+    "version": 3,
+    "internalName": "AK47SportsProvider",
+    "description": "Watch Live TV channels & sports via AK47Sports",
+    "url": "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/builds/AK47SportsProvider.cs3",
+    "name": "AK47SportsProvider",
+    "sourceRepo": "CNC Repo (All Language)",
+    "isDuplicate": false
+  },
+  {
     "iconUrl": "https://anikototv.to/AnikotoTheme/assets/images/favicon.png",
     "fileHash": "sha256-5ce4df1afde0bff6ebb41926c9ef1b70293117d1b50e9045315ef23d2cfebc03",
     "apiVersion": 1,
@@ -2683,6 +2705,28 @@
     "isDuplicate": false
   },
   {
+    "iconUrl": "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/refs/heads/master/Logos/CrexiFyProvider/logo.png",
+    "fileHash": "sha256-d15f1bfaf1dbaa52430199f8964d94abdc090d92e1981948e9fd3b7c6b50abd0",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/NivinCNC/CNCVerse-Cloud-Stream-Extension",
+    "fileSize": 121836,
+    "status": 1,
+    "language": "ta",
+    "authors": [
+      "NivinCNC"
+    ],
+    "tvTypes": [
+      "Live"
+    ],
+    "version": 2,
+    "internalName": "CrexiFyProvider",
+    "description": "Watch Live TV channels & sports via CrexiFy TV",
+    "url": "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/builds/CrexiFyProvider.cs3",
+    "name": "CrexiFyProvider",
+    "sourceRepo": "CNC Repo (All Language)",
+    "isDuplicate": false
+  },
+  {
     "iconUrl": "https://cricfy.pro/wp-content/uploads/2024/11/cropped-cricfytv-2.png",
     "fileHash": "sha256-422c6458a196043b6816496b7bb30da90ffc3f7f3b7ed1d8d087cc91d48b336d",
     "apiVersion": 1,
@@ -2812,6 +2856,28 @@
     "description": "Indian Multi-language HD Provider",
     "url": "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/builds/EinthusanProvider.cs3",
     "name": "EinthusanProvider",
+    "sourceRepo": "CNC Repo (All Language)",
+    "isDuplicate": false
+  },
+  {
+    "iconUrl": "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/refs/heads/master/Logos/GeeSportsProvider/logo.png",
+    "fileHash": "sha256-3476964d95936d4998748afd41edc6a8b7bec144bf47833dbb220b9d94773351",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/NivinCNC/CNCVerse-Cloud-Stream-Extension",
+    "fileSize": 119464,
+    "status": 1,
+    "language": "ta",
+    "authors": [
+      "NivinCNC"
+    ],
+    "tvTypes": [
+      "Live"
+    ],
+    "version": 2,
+    "internalName": "GeeSportsProvider",
+    "description": "Watch Live TV channels & sports via GeeSports",
+    "url": "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/builds/GeeSportsProvider.cs3",
+    "name": "GeeSportsProvider",
     "sourceRepo": "CNC Repo (All Language)",
     "isDuplicate": false
   },
@@ -3182,10 +3248,10 @@
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/refs/heads/master/Logos/PlayZTVProvider/logo.jpg",
-    "fileHash": "sha256-f4c9a2804c3520d364d5d8a3926f9aa8f86329bf8cce3dc664f58521e2a1a819",
+    "fileHash": "sha256-c0c54adcfc1b90671377acec89a155a01b4c314316479e00f60cf721f96a934f",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/NivinCNC/CNCVerse-Cloud-Stream-Extension",
-    "fileSize": 120932,
+    "fileSize": 121444,
     "status": 1,
     "language": "ta",
     "authors": [
@@ -3194,7 +3260,7 @@
     "tvTypes": [
       "Live"
     ],
-    "version": 51,
+    "version": 52,
     "internalName": "PlayZTVProvider",
     "description": "Watch Live TV channels & sports via PlayZTV",
     "url": "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/builds/PlayZTVProvider.cs3",
@@ -3319,10 +3385,10 @@
   },
   {
     "iconUrl": "https://sportzxlive.com/wp-content/uploads/2026/04/cropped-logo-1-2048x1611-1-1024x806.png",
-    "fileHash": "sha256-933102587bd82b9a4cedc2f8ec4dda39db2cee39c762eb2cdc74786463918a0b",
+    "fileHash": "sha256-0491ac9ab8d8e0e2dd2af458ce24ab648734d1b2fe1e95c4270e9c7fa14151f9",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/NivinCNC/CNCVerse-Cloud-Stream-Extension",
-    "fileSize": 124548,
+    "fileSize": 125077,
     "status": 1,
     "language": "ta",
     "authors": [
@@ -3331,7 +3397,7 @@
     "tvTypes": [
       "Live"
     ],
-    "version": 34,
+    "version": 35,
     "internalName": "SportzxProvider",
     "description": "Watch Live Sports Events via SportzX",
     "url": "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/builds/SportzxProvider.cs3",
@@ -7636,6 +7702,128 @@
     "apiVersion": 1,
     "fileHash": "sha256-d7d600dfc2a7ea05a2c3fa75323c84dfb1065948408ed449acf8565c7eeb35fc",
     "sourceRepo": "Desi",
+    "isDuplicate": false
+  },
+  {
+    "iconUrl": "https://www.google.com/s2/favicons?domain=www.dailymotion.com&sz=%size%",
+    "jarFileSize": 49791,
+    "fileHash": "sha256-9036525a64e8b3c8fe04f94e9fe89a744c13d69af684ed0d2ad2a7eb0f332cd9",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/recloudstream/extensions",
+    "fileSize": 11472,
+    "status": 1,
+    "authors": [
+      "Luna712"
+    ],
+    "tvTypes": [
+      "Others"
+    ],
+    "version": 4,
+    "internalName": "DailymotionProvider",
+    "jarUrl": "https://raw.githubusercontent.com/recloudstream/extensions/builds/DailymotionProvider.jar",
+    "description": "Watch content from Dailymotion",
+    "url": "https://raw.githubusercontent.com/recloudstream/extensions/builds/DailymotionProvider.cs3",
+    "name": "DailymotionProvider",
+    "jarHash": "sha256-542c325f2e1e1f61db60952d161325b62ff58712b1b2020e6df50727fdd03bf2",
+    "sourceRepo": "Cloudstream providers repository",
+    "isDuplicate": false
+  },
+  {
+    "iconUrl": "https://www.google.com/s2/favicons?domain=archive.org&sz=%size%",
+    "jarFileSize": 125513,
+    "fileHash": "sha256-54f3de560bebeff2e4a10d1163f6146313c59061d21c3a230125611f01b531eb",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/recloudstream/extensions",
+    "fileSize": 28037,
+    "status": 1,
+    "authors": [
+      "Luna712"
+    ],
+    "tvTypes": [
+      "Others"
+    ],
+    "version": 1,
+    "internalName": "InternetArchiveProvider",
+    "jarUrl": "https://raw.githubusercontent.com/recloudstream/extensions/builds/InternetArchiveProvider.jar",
+    "description": "Watch content from the Internet Archive at archive.org",
+    "url": "https://raw.githubusercontent.com/recloudstream/extensions/builds/InternetArchiveProvider.cs3",
+    "name": "InternetArchiveProvider",
+    "jarHash": "sha256-765f2f7664630c343420019ee86345451f5c950177b0f0319623282bde9bd58f",
+    "sourceRepo": "Cloudstream providers repository",
+    "isDuplicate": false
+  },
+  {
+    "iconUrl": "https://www.google.com/s2/favicons?domain=invidious.io&sz=%size%",
+    "jarFileSize": 62289,
+    "fileHash": "sha256-a0a2ff7e8484f69118598d347458774935733399ba0f76ef0d4921886a7db4a9",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/recloudstream/extensions",
+    "fileSize": 13695,
+    "status": 1,
+    "authors": [
+      "Cloudburst"
+    ],
+    "tvTypes": [
+      "Others"
+    ],
+    "version": 9,
+    "internalName": "InvidiousProvider",
+    "jarUrl": "https://raw.githubusercontent.com/recloudstream/extensions/builds/InvidiousProvider.jar",
+    "description": "Watch content from any invidious instance",
+    "url": "https://raw.githubusercontent.com/recloudstream/extensions/builds/InvidiousProvider.cs3",
+    "name": "InvidiousProvider",
+    "jarHash": "sha256-d38e909bceba6c65c47a028a8aadfe83d09da976ffaef9cb2dd35a7c227b8453",
+    "sourceRepo": "Cloudstream providers repository",
+    "isDuplicate": false
+  },
+  {
+    "iconUrl": "https://www.google.com/s2/favicons?domain=twitch.tv&sz=%size%",
+    "jarFileSize": 56997,
+    "fileHash": "sha256-a7cc95f77bbd00a311d122201c63babe70b63fb398641fa28bf2b2c77346150a",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/recloudstream/extensions",
+    "fileSize": 15239,
+    "status": 1,
+    "authors": [
+      "CranberrySoup"
+    ],
+    "tvTypes": [
+      "Live"
+    ],
+    "version": 2,
+    "internalName": "TwitchProvider",
+    "jarUrl": "https://raw.githubusercontent.com/recloudstream/extensions/builds/TwitchProvider.jar",
+    "description": "Watch livestreams from Twitch",
+    "url": "https://raw.githubusercontent.com/recloudstream/extensions/builds/TwitchProvider.cs3",
+    "name": "TwitchProvider",
+    "jarHash": "sha256-88086809ed6ccc21cca611ce2ba4f2563b1082486ffda3daa6350da9126b548b",
+    "sourceRepo": "Cloudstream providers repository",
+    "isDuplicate": false
+  },
+  {
+    "iconUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/09/YouTube_full-color_icon_%282017%29.svg/3840px-YouTube_full-color_icon_%282017%29.svg.png",
+    "jarFileSize": 46472,
+    "fileHash": "sha256-a246eb1584cec9e69ba8c50136b9e8dc11a2fc0ab225710c31ad66c2ec4f4efe",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/recloudstream/extensions",
+    "fileSize": 13152,
+    "status": 1,
+    "authors": [
+      "KaifTaufiq"
+    ],
+    "tvTypes": [
+      "Other",
+      "Live",
+      "TvSeries"
+    ],
+    "version": 1,
+    "internalName": "YoutubeProvider",
+    "jarUrl": "https://raw.githubusercontent.com/recloudstream/extensions/builds/YoutubeProvider.jar",
+    "description": "Watch Youtube in Cloudstream",
+    "url": "https://raw.githubusercontent.com/recloudstream/extensions/builds/YoutubeProvider.cs3",
+    "name": "YoutubeProvider",
+    "jarHash": "sha256-0d83e79f196464e50b8b1aa4c13683b2428fc3556651a0d190981c1149b3ea41",
+    "sourceRepo": "Cloudstream providers repository",
     "isDuplicate": false
   }
 ]
