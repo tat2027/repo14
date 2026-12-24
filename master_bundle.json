@@ -4017,11 +4017,11 @@
   {
     "url": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/GoTaku.cs3",
     "status": 1,
-    "version": 14,
+    "version": 15,
     "name": "GoTaku",
     "internalName": "GoTaku",
     "authors": [
-      "raghav"
+      "KSHITIJ8473"
     ],
     "description": "Hardsub and dub from Gotaku",
     "fileSize": 72452,
@@ -4034,7 +4034,7 @@
     ],
     "iconUrl": "https://gotaku.to/images/icons/logo-white.png?v21",
     "apiVersion": 1,
-    "fileHash": "sha256-790da407529867811a456e561ae722b6603d776b6bad20c8ae5e6d744dbb6899",
+    "fileHash": "sha256-ebb023225e6b34671b483c28b8b6eafa8669d54f8d578a230aaa23126d5d9d5d",
     "sourceRepo": "Raghav Repo",
     "isDuplicate": false
   },
@@ -4352,14 +4352,14 @@
   {
     "url": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/RaghavAnime.cs3",
     "status": 1,
-    "version": 101,
+    "version": 105,
     "name": "RaghavAnime",
     "internalName": "RaghavAnime",
     "authors": [
-      "raghav"
+      "KSHITIJ8473"
     ],
     "description": "ONE STOP SOLUTION FOR ANIME(SUB,DUB,hardsub) collection of best sources",
-    "fileSize": 661560,
+    "fileSize": 677993,
     "repositoryUrl": "https://github.com/KSHITIJ8473/raghav",
     "language": "en",
     "tvTypes": [
@@ -4369,21 +4369,21 @@
     ],
     "iconUrl": "https://www.pngall.com/wp-content/uploads/13/Anime-Logo-PNG-Images.png",
     "apiVersion": 1,
-    "fileHash": "sha256-3190ebfb5a0a6d1da68af28ed1d333a57a249ed1e384926189c52f1ee0c4848a",
+    "fileHash": "sha256-2c86a418ea3c6ce8eb1de83e854c93be9a94ae755e008d607577f724c8111324",
     "sourceRepo": "Raghav Repo",
     "isDuplicate": false
   },
   {
     "url": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/RaghavAnimeKitsu.cs3",
     "status": 1,
-    "version": 52,
+    "version": 56,
     "name": "RaghavAnimeKitsu",
     "internalName": "RaghavAnimeKitsu",
     "authors": [
-      "raghav"
+      "KSHITIJ8473"
     ],
     "description": "ONE STOP SOLUTION FOR ANIME(SUB,DUB,hardsub) collection of best sources - Kitsu Catalog",
-    "fileSize": 648468,
+    "fileSize": 666031,
     "repositoryUrl": "https://github.com/KSHITIJ8473/raghav",
     "language": "en",
     "tvTypes": [
@@ -4393,7 +4393,7 @@
     ],
     "iconUrl": "https://www.pngall.com/wp-content/uploads/13/Anime-Logo-PNG-Images.png",
     "apiVersion": 1,
-    "fileHash": "sha256-5a2cfd258a845e8220b0700eb33a944c3f8792b5e365d38420f24407cf82c102",
+    "fileHash": "sha256-c1890524a1b9145ae473a2e5ca1e46a0c8791d8c4b9aa49424128e2a81bba77a",
     "sourceRepo": "Raghav Repo",
     "isDuplicate": false
   },
@@ -4425,14 +4425,14 @@
   {
     "url": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/ReAnime.cs3",
     "status": 1,
-    "version": 12,
+    "version": 15,
     "name": "ReAnime",
     "internalName": "ReAnime",
     "authors": [
       "KSHITIJ8473"
     ],
     "description": "Re:ANIME - Anime with Sub & Dub",
-    "fileSize": 64863,
+    "fileSize": 79344,
     "repositoryUrl": "https://github.com/KSHITIJ8473/raghav",
     "language": "en",
     "tvTypes": [
@@ -4442,7 +4442,7 @@
     ],
     "iconUrl": "https://reanime.wtf/logo-480.webp",
     "apiVersion": 1,
-    "fileHash": "sha256-2c38d059a21f7a3bfc0acd43419993e49ef905dfaf5dffcb8d90a30d257846ad",
+    "fileHash": "sha256-fccd7bd1b29dce8d8c9a325ea19bccf66af6d8e72fe51ebb4893d911f6b9aadc",
     "sourceRepo": "Raghav Repo",
     "isDuplicate": false
   },
