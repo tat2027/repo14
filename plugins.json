@@ -6753,7 +6753,7 @@
     "iconUrl": "https://raw.githubusercontent.com/Shakzz890/cloudstream-extensions-shakzz/main/icons/moviebox.jpg",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/Shakzz890/cloudstream-extensions-shakzz",
-    "fileSize": 87682,
+    "fileSize": 154701,
     "status": 1,
     "language": "en",
     "authors": [
@@ -6763,11 +6763,57 @@
       "Movie",
       "TvSeries"
     ],
-    "version": 2,
+    "version": 5,
     "internalName": "MovieBox_shakzz_repo",
     "description": "MovieBox provider extension",
     "url": "https://raw.githubusercontent.com/Shakzz890/cloudstream-extensions-shakzz/builds/MovieBox.cs3",
     "name": "MovieBox [Shakzz Repo]",
+    "sourceRepo": "Shakzz Repo",
+    "isDuplicate": true
+  },
+  {
+    "iconUrl": "https://raw.githubusercontent.com/Shakzz890/cloudstream-extensions-shakzz/main/icons/bilibili.png",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/Shakzz890/cloudstream-extensions-shakzz",
+    "fileSize": 46262,
+    "status": 1,
+    "language": "en",
+    "authors": [
+      "Shakzz"
+    ],
+    "tvTypes": [
+      "Anime",
+      "Movie",
+      "TvSeries"
+    ],
+    "version": 2,
+    "internalName": "BiliBiliProvider",
+    "description": "BiliBili TV anime, movies, series and videos, including Tagalog-dubbed titles.",
+    "url": "https://raw.githubusercontent.com/Shakzz890/cloudstream-extensions-shakzz/builds/BiliBiliProvider.cs3",
+    "name": "BiliBiliProvider",
+    "sourceRepo": "Shakzz Repo",
+    "isDuplicate": false
+  },
+  {
+    "iconUrl": "https://raw.githubusercontent.com/Shakzz890/cloudstream-extensions-shakzz/main/icons/sportzx.jpg",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/Shakzz890/cloudstream-extensions-shakzz",
+    "fileSize": 110479,
+    "status": 1,
+    "language": "en",
+    "authors": [
+      "Shakzz"
+    ],
+    "tvTypes": [
+      "Live",
+      "Movie",
+      "TvSeries"
+    ],
+    "version": 38,
+    "internalName": "SportzxProvider_shakzz_repo",
+    "description": "SportzX live sports and match highlights.",
+    "url": "https://raw.githubusercontent.com/Shakzz890/cloudstream-extensions-shakzz/builds/SportzxProvider.cs3",
+    "name": "SportzxProvider [Shakzz Repo]",
     "sourceRepo": "Shakzz Repo",
     "isDuplicate": true
   },
@@ -7077,6 +7123,30 @@
     "iconUrl": "https://raw.githubusercontent.com/decodede/cs-repo/main/icons/AryaVidya.png",
     "apiVersion": 1,
     "fileHash": "sha256-e98ef8bb334859c698f6484387ab705a154473ba4085fbd0107c8629644531d8",
+    "sourceRepo": "Desi",
+    "isDuplicate": false
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Faisal0786/Desi/builds/AryPlus.cs3",
+    "status": 1,
+    "version": 1,
+    "name": "AryPlus",
+    "internalName": "AryPlus",
+    "authors": [
+      "Faisal"
+    ],
+    "description": "ARY PLUS :- Pakistani Urdu Daramas",
+    "fileSize": 65615,
+    "repositoryUrl": "https://github.com/Faisal0786/Desi",
+    "language": "ur",
+    "tvTypes": [
+      "TvSeries",
+      "Movie",
+      "Live"
+    ],
+    "iconUrl": "https://aryplus.tv/favicon.ico",
+    "apiVersion": 1,
+    "fileHash": "sha256-05fa2bdb10e9dae3a37ae34b2e1af94736655a6f3045f1af0faace4e5883a7b7",
     "sourceRepo": "Desi",
     "isDuplicate": false
   },
